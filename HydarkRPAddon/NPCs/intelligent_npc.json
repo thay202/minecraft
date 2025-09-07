@@ -1,0 +1,24 @@
+{ 
+  "format_version": "1.10", 
+  "minecraft:npc": {
+    "description": {
+      "identifier": "hydarkrp:intelligent_npc",
+      "is_summonable": true,
+      "is_spawnable": true
+    },
+    "components": {
+      "minecraft:dialogue": {
+        "dialogue": [
+          {
+            "id": "greet",
+            "text": "Olá, viajante! Como posso ajudar você?"
+          },
+          {
+            "id": "quest",
+            "text": "Você está pronto para uma nova aventura?"
+          }
+        ]
+      }
+    }
+  }
+}
